@@ -1,0 +1,43 @@
+# ---- TERRAFORM ----
+
+# Diretório de estado local do Terraform
+.terraform/
+.terraform.tfstate*
+terraform.tfstate*
+crash.log
+
+# Arquivos de estado (sensíveis!)
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+*.lock.hcl
+
+# Planos ("terraform plan -out")
+*.tfplan
+*.tfplan.*
+*.out
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*-key-*
+
+# Local configuration
+.terraformrc
+terraform.rc
+
+# Logs
+*.log
+
+# Arquivos sensíveis opcionais
+secrets.auto.tfvars
+sensitive.auto.tfvars
+
+# Arquivos temporários do editor
+*.swp
+*.swo
+*.tmp
+*~
